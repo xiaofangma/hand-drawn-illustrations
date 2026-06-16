@@ -1,0 +1,4 @@
+interface:
+  display_name: "手写插画 Skill"
+  short_description: "为文章生成黑色手写插画。"
+  default_prompt: "使用 $hand-drawn-illustrations 为我的文章设计黑色手写正文插画。"
